@@ -1,4 +1,5 @@
 import os
+import shutil
 import subprocess
 import sys
 
@@ -18,11 +19,16 @@ if count >= MAX_ITERATIONS:
 with open(COUNTER_FILE, "w") as f:
     f.write(str(count + 1))
 
-# 2. Run TypeScript and Python checks
-checks = [
-    ["npx", "--no-install", "tsc", "--noEmit"],
-    ["ruff", "check", "."],
-]
+# 2. Run TypeScript and Python checks, skipping any whose tooling is unavailable
+checks = []
+if os.path.exists("tsconfig.json") and os.path.exists("node_modules/.bin/tsc"):
+    checks.append(["npx", "--no-install", "tsc", "--noEmit"])
+else:
+    print("Skipping tsc: no tsconfig.json or TypeScript not installed.", file=sys.stderr)
+if shutil.which("ruff"):
+    checks.append(["ruff", "check", "."])
+else:
+    print("Skipping ruff: not installed.", file=sys.stderr)
 
 for cmd in checks:
     result = subprocess.run(cmd, capture_output=True, text=True, check=False)
