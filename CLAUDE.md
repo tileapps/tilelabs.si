@@ -171,3 +171,18 @@ file said it superseded the morning one and restated what was still open (T-491)
 None of the three is a request for a plan or a question back. If something genuinely
 cannot be finished at close, it is blocked on the ledger and named in the handoff —
 not left for them to remember.
+
+# Project Rules & Autonomous Workflow
+
+## Stack & Architecture
+- Frontend is Next.js + React written in strict TypeScript (`.ts`/`.tsx`) and CSS. Never use `any` types or untyped `.js` files for new components.
+- Python scripts are strictly for build/data pipelines; keep them isolated from Next.js runtime code.
+
+## Memory & Self-Learning
+- Before writing code, read `LESSONS.md` to avoid past mistakes.
+- Whenever a check fails and you fix a non-obvious root cause, append a 1-line rule to `LESSONS.md` before finishing.
+
+## Quality & Token Rules
+- Never leave `TODO` comments or placeholder code.
+- Before finishing multi-file changes, spawn a fresh subagent to review `git diff` against the prompt for logic gaps or slop.
+- Do not run `tsc` or `lint` manually; the `Stop` hook verifies everything automatically
