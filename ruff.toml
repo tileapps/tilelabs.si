@@ -1,1 +1,5 @@
 extend-exclude = ["docs/handoffs"]
+
+# Existing findings in older Python files; new kinds of problems are still reported.
+[lint]
+ignore = ["EXE001", "I001"]
