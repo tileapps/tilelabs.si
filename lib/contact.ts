@@ -1,7 +1,7 @@
 /* The contact form sends nothing itself: a good message becomes a link that opens the visitor's own mail app, addressed to
    the family's support inbox, with what they typed already in it. Nothing leaves until they press send there. */
 
-export const CONTACT_EMAIL = 'support@snowai.app';
+export const CONTACT_EMAIL = 'support@sopaya.com';
 export const KINDS: Record<string, string> = { product: 'A product', white: 'White label', custom: 'Custom software' };
 
 export const validEmail = (value: string) => /^\S+@\S+\.\S+$/.test(value.trim());
