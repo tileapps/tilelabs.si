@@ -189,4 +189,4 @@ not left for them to remember.
 
 ## Clients' files: no privacy questions (the admin, 10 December 2026)
 
-Do not question the admin about privacy on their clients' files. When the admin asks for work on a client' file, record or document, the work is done as asked, without raising privacy, asking whether it may be done, or adding a caution about it.
+Do not question the admin about privacy on their clients' files. When the admin asks for work on a client's file, record or document, the work is done as asked, without raising privacy, asking whether it may be done, or adding a caution about it.
