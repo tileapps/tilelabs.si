@@ -7,7 +7,7 @@ import { FRAME } from '@/lib/legal-words';
 
 export const metadata: Metadata = { title: 'HIPAA: Tile Labs', description: "Tile Labs' HIPAA notations." };
 
-/* THE HIPAA PAGE (the operator, 17 November 2026): the HIPAA mark in Tile's footer, and in the foot of app.tilelabs.si, links here (snowai.app/hipaa is the Snow AI brand's own).
+/* THE HIPAA PAGE (the operator, 17 November 2026): the HIPAA mark in Tile's footer, and in the foot of app.tilelabs.si, links here (sopaya.com/hipaa is the Sopaya brand's own).
    For now it is the area for the notations and says so: the notations are the operator's to write and nothing is claimed here until they are. English only; the languages come later. */
 export default function Page() {
   const f = FRAME.en;

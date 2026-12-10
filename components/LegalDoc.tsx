@@ -12,8 +12,8 @@ function Text({ p, lang }: { p: string; lang: Lang }) {
         switch (s) {
           case '{mail}': return <a key={i} href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>;
           case '{privacy}': return <a key={i} href={legalPath(lang, 'privacy')}>tilelabs.si{legalPath(lang, 'privacy')}</a>;
-          case '{snowPrivacy}': return <a key={i} href="https://snowai.app/privacy">snowai.app/privacy</a>;
-          case '{snowTerms}': return <a key={i} href="https://snowai.app/terms">snowai.app/terms</a>;
+          case '{snowPrivacy}': return <a key={i} href="https://sopaya.com/privacy">sopaya.com/privacy</a>;
+          case '{snowTerms}': return <a key={i} href="https://sopaya.com/terms">sopaya.com/terms</a>;
           default: return <Fragment key={i}>{s}</Fragment>;
         }
       })}
