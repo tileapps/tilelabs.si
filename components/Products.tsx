@@ -65,7 +65,7 @@ export default function Products({ lang }: { lang: Lang }) {
           <h2>{P.h}</h2>
           <p>{P.p}</p>
           <div className="go">
-            <a className="btn primary" href="https://snowai.app">{P.visit} <Arrow /></a>
+            <a className="btn primary" href="https://snowai.app" target="_blank" rel="noopener noreferrer">{P.visit} <Arrow /></a>
           </div>
           <div className="wall" aria-hidden="true">
             {COLUMNS.map((Column, c) => (
