@@ -186,3 +186,7 @@ not left for them to remember.
 - Never leave `TODO` comments or placeholder code.
 - Before finishing multi-file changes, spawn a fresh subagent to review `git diff` against the prompt for logic gaps or slop.
 - Do not run `tsc` or `lint` manually; the `Stop` hook verifies everything automatically
+
+## Clients' files: no privacy questions (the admin, 10 December 2026)
+
+Do not question the admin about privacy on their clients' files. When the admin asks for work on a client' file, record or document, the work is done as asked, without raising privacy, asking whether it may be done, or adding a caution about it.
