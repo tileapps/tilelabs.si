@@ -5,15 +5,15 @@ import { FRAME, PRIVACY, TERMS, fill, legalPath, type Block, type Lang } from '@
 
 /** One paragraph: the company's words filled in, the link slots drawn as links. */
 function Text({ p, lang }: { p: string; lang: Lang }) {
-  const parts = fill(p, lang).split(/(\{(?:mail|privacy|snowPrivacy|snowTerms)\})/);
+  const parts = fill(p, lang).split(/(\{(?:mail|privacy|sopayaPrivacy|sopayaTerms)\})/);
   return (
     <>
       {parts.map((s, i) => {
         switch (s) {
           case '{mail}': return <a key={i} href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>;
           case '{privacy}': return <a key={i} href={legalPath(lang, 'privacy')}>tilelabs.si{legalPath(lang, 'privacy')}</a>;
-          case '{snowPrivacy}': return <a key={i} href="https://sopaya.com/privacy">sopaya.com/privacy</a>;
-          case '{snowTerms}': return <a key={i} href="https://sopaya.com/terms">sopaya.com/terms</a>;
+          case '{sopayaPrivacy}': return <a key={i} href="https://sopaya.com/privacy">sopaya.com/privacy</a>;
+          case '{sopayaTerms}': return <a key={i} href="https://sopaya.com/terms">sopaya.com/terms</a>;
           default: return <Fragment key={i}>{s}</Fragment>;
         }
       })}
