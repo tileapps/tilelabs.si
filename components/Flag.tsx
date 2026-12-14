@@ -1,7 +1,7 @@
 import type { Lang } from '@/lib/legal-words';
 
 /** Small drawn flags for the language menu, so they look the same on every device (a flag emoji is only two letters on Windows).
-    A language is not a country: English is the Union Jack, Spanish the plain red and yellow bands, Hindi India's flag, Chinese the red field with the yellow star; Japanese the red disc, Korean the red and blue taegeuk on white, Portuguese the green and red fields (T-3829); Arabic the green field of the Arab League with a white ring, since no one country speaks for it (T-3832). Drawn as the family's menu draws them (snowai family/flags.tsx). */
+    A language is not a country: English is the Union Jack, Spanish the plain red and yellow bands, Hindi India's flag, Chinese the red field with the yellow star; Japanese the red disc, Korean the red and blue taegeuk on white, Portuguese the green and red fields (T-3829); Arabic the green field of the Arab League with a white ring, since no one country speaks for it (T-3832). Drawn as the family's menu draws them (sopaya family/flags.tsx). */
 export default function Flag({ code, id }: { code: Lang; id: string }) {
   const clip = `flag-${id}-${code}`;
   return (
