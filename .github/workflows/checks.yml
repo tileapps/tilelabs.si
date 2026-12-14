@@ -1,6 +1,6 @@
 # What has to be true before anything merges.
 #
-# Copied from snowai-app/metis (from snowai-app/story, from snowai-app/hq). Asked for by the operator 13 September 2026, after looking at a third-party
+# Copied from tileapps/metis (from tileapps/story, from tileapps/hq). Asked for by the operator 13 September 2026, after looking at a third-party
 # code-scanning product and asking whether this could be done without giving
 # anybody a key to the private repositories. It can, and this is it.
 #
